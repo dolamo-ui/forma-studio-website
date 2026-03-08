@@ -1,0 +1,854 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Forma Studio — Interior Design</title>
+
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<nav class="navbar" id="main-nav">
+
+
+  <div class="logo" onclick="showPage('home')" role="button" tabindex="0" aria-label="Go to Home">
+    <div class="logo-icon"><span>F</span></div>
+    <div class="logo-text">
+      <span class="logo-name">FORMA</span>
+      <span class="logo-sub">Studio · Interior Design</span>
+    </div>
+  </div>
+
+
+  <ul class="nav-links" role="list">
+    <li><a href="#" id="nav-home"    class="active" onclick="showPage('home');   return false;">Home</a></li>
+    <li><a href="#" id="nav-about"             onclick="showPage('about');  return false;">About &amp; Services</a></li>
+    <li><a href="#" id="nav-contact"           onclick="showPage('contact');return false;">Contact</a></li>
+    <li><a href="#" class="nav-btn"            onclick="showPage('contact');return false;">Get a Quote</a></li>
+  </ul>
+
+
+  <button class="hamburger" id="hamburger-btn" onclick="openDrawer()" aria-label="Open menu">
+    <span></span>
+    <span></span>
+    <span></span>
+  </button>
+</nav>
+
+<div class="mobile-drawer" id="mobile-drawer" role="dialog" aria-modal="true">
+  <button class="drawer-close" onclick="closeDrawer()" aria-label="Close menu">✕</button>
+  <a href="#" onclick="showPage('home');   closeDrawer(); return false;">Home</a>
+  <a href="#" onclick="showPage('about');  closeDrawer(); return false;">About &amp; Services</a>
+  <a href="#" onclick="showPage('contact');closeDrawer(); return false;">Contact</a>
+</div>
+
+<main class="page active" id="page-home">
+
+
+  <section class="hero">
+
+
+    <div class="hero-left">
+      <div class="section-label fade-up delay-1">Award-winning Studio · Est. 2009</div>
+
+      <h1 class="fade-up delay-2">
+        Spaces that<br>
+        <span class="text-italic">move you</span>
+      </h1>
+
+      <p class="fade-up delay-3">
+        We design interiors that balance beauty with function —
+        transforming homes, offices, and hospitality spaces into
+        environments that inspire daily life.
+      </p>
+
+      <div class="hero-actions fade-up delay-4">
+        <button class="btn btn-gold" onclick="showPage('about')">Our Services</button>
+        <button class="btn btn-outline" style="color:var(--cream);border-color:var(--taupe);" onclick="showPage('contact')">Start a Project</button>
+      </div>
+    </div>
+
+
+    <div class="hero-right">
+
+      <svg class="hero-scene-svg" viewBox="0 0 560 580" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
+
+        <rect width="560" height="580" fill="#3d2b22"/>
+
+        <polygon points="0,370 560,340 560,580 0,580" fill="#1e1410"/>
+
+        <line x1="0" y1="430" x2="560" y2="410" stroke="#2a1c14" stroke-width="2"/>
+        <line x1="0" y1="490" x2="560" y2="475" stroke="#2a1c14" stroke-width="2"/>
+        <line x1="0" y1="545" x2="560" y2="535" stroke="#2a1c14" stroke-width="2"/>
+        <line x1="80"  y1="370" x2="65"  y2="580" stroke="#2a1c14" stroke-width="1.5"/>
+        <line x1="200" y1="355" x2="195" y2="580" stroke="#2a1c14" stroke-width="1.5"/>
+        <line x1="310" y1="345" x2="315" y2="580" stroke="#2a1c14" stroke-width="1.5"/>
+        <line x1="430" y1="340" x2="445" y2="580" stroke="#2a1c14" stroke-width="1.5"/>
+
+        <rect x="20"  y="30" width="150" height="310" fill="none" stroke="#4a3528" stroke-width="1"/>
+        <rect x="30"  y="40" width="130" height="290" fill="none" stroke="#4a3528" stroke-width=".5"/>
+        <rect x="195" y="30" width="170" height="310" fill="none" stroke="#4a3528" stroke-width="1"/>
+        <rect x="205" y="40" width="150" height="290" fill="none" stroke="#4a3528" stroke-width=".5"/>
+        <rect x="390" y="30" width="150" height="310" fill="none" stroke="#4a3528" stroke-width="1"/>
+        <rect x="400" y="40" width="130" height="290" fill="none" stroke="#4a3528" stroke-width=".5"/>
+
+        <rect x="195" y="50" width="170" height="270" fill="#1a2535"/>
+        <rect x="200" y="55" width="160" height="260" fill="#1e2d42"/>
+
+        <rect x="195" y="50" width="170" height="270" fill="none" stroke="#5a4030" stroke-width="3"/>
+        <line x1="280" y1="50"  x2="280" y2="320" stroke="#5a4030" stroke-width="2"/>
+        <line x1="195" y1="185" x2="365" y2="185" stroke="#5a4030" stroke-width="2"/>
+
+        <circle cx="225" cy="90"  r="1"   fill="#c9a96e" opacity=".6"/>
+        <circle cx="255" cy="110" r="1.5" fill="white"   opacity=".35"/>
+        <circle cx="300" cy="80"  r="1"   fill="white"   opacity=".3"/>
+        <circle cx="330" cy="100" r="1"   fill="#c9a96e" opacity=".5"/>
+        <circle cx="348" cy="75"  r="1.5" fill="white"   opacity=".35"/>
+
+        <rect x="70"  y="365" width="330" height="85" rx="6" fill="#5a3e30"/>
+        <rect x="70"  y="354" width="330" height="28" rx="5" fill="#6b4a38"/>
+        <rect x="70"  y="365" width="22"  height="85" rx="3" fill="#6b4a38"/>
+        <rect x="378" y="365" width="22"  height="85" rx="3" fill="#6b4a38"/>
+
+        <rect x="96"  y="360" width="94"  height="65" rx="8" fill="#7a5545"/>
+        <rect x="200" y="360" width="70"  height="65" rx="8" fill="#8a6050"/>
+        <rect x="280" y="360" width="94"  height="65" rx="8" fill="#7a5545"/>
+
+        <rect x="155" y="460" width="190" height="7" rx="3" fill="#4a3020"/>
+        <rect x="165" y="467" width="8"   height="38" fill="#3d2818"/>
+        <rect x="327" y="467" width="8"   height="38" fill="#3d2818"/>
+
+        <rect x="190" y="453" width="40" height="8" rx="2" fill="#c9a96e" opacity=".8"/>
+        <rect x="234" y="452" width="30" height="8" rx="2" fill="#9c7c6a" opacity=".9"/>
+        <rect x="268" y="453" width="20" height="8" rx="2" fill="#b8a898" opacity=".8"/>
+
+        <rect x="430" y="230" width="4" height="150" fill="#4a3020"/>
+        <polygon points="413,230 455,230 447,205 421,205" fill="#c9a96e" opacity=".75"/>
+        <ellipse cx="432" cy="230" rx="18" ry="5" fill="#e8d090" opacity=".3"/>
+        <ellipse cx="432" cy="225" rx="55" ry="46" fill="rgba(201,169,110,.09)"/>
+
+        <rect x="500" y="355" width="14" height="28" rx="3" fill="#4a3020"/>
+        <rect x="496" y="343" width="22" height="14" rx="3" fill="#3d2818"/>
+        <ellipse cx="507" cy="338" rx="18" ry="20" fill="#2d3f20"/>
+        <path d="M507,318 C500,302 486,297 483,308 C492,305 502,318 507,332Z" fill="#3a5028"/>
+        <path d="M507,318 C514,302 528,297 531,308 C522,305 512,318 507,332Z" fill="#3a5028"/>
+
+        <rect x="40" y="85" width="88" height="110" fill="#1a1410"/>
+        <rect x="45" y="90" width="78" height="100" fill="#252018"/>
+        <circle cx="84"  cy="140" r="28" fill="none" stroke="#c9a96e" stroke-width="1.5" opacity=".4"/>
+        <circle cx="84"  cy="140" r="16" fill="rgba(201,169,110,.08)"/>
+
+        <rect x="263" y="0" width="4" height="85" fill="#4a3528"/>
+        <ellipse cx="265" cy="95" rx="28" ry="12" fill="#c9a96e" opacity=".55"/>
+        <ellipse cx="265" cy="85" rx="26" ry="9"  fill="#e8d090" opacity=".35"/>
+        <ellipse cx="265" cy="95" rx="60" ry="42" fill="rgba(201,169,110,.08)"/>
+      </svg>
+
+
+      <div class="hero-badge">
+        <span class="badge-num">15+</span>
+        <span class="badge-text">Years</span>
+      </div>
+    </div>
+  </section>
+
+
+  <div class="stats-strip animate-on-scroll">
+    <div class="stat">
+      <div class="stat-number">340<sup>+</sup></div>
+      <div class="stat-label">Projects Done</div>
+    </div>
+    <div class="stat">
+      <div class="stat-number">18</div>
+      <div class="stat-label">Design Awards</div>
+    </div>
+    <div class="stat">
+      <div class="stat-number">12</div>
+      <div class="stat-label">Countries</div>
+    </div>
+    <div class="stat">
+      <div class="stat-number">98<sup>%</sup></div>
+      <div class="stat-label">Happy Clients</div>
+    </div>
+  </div>
+
+
+  <section class="section">
+    <div class="container">
+      <div class="section-label animate-on-scroll">Selected Work</div>
+      <h2 class="animate-on-scroll">Featured <span class="text-italic">projects</span></h2>
+      <div class="divider animate-on-scroll"></div>
+
+      <div class="projects-grid">
+
+
+        <div class="project-card animate-on-scroll" onclick="showPage('about')">
+          <svg class="project-thumb" viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+            <rect width="400" height="300" fill="#2a1f18"/>
+            <polygon points="0,200 400,175 400,300 0,300" fill="#1a1410"/>
+            <line x1="0" y1="225" x2="400" y2="212" stroke="#221a14" stroke-width="2"/>
+            <line x1="0" y1="265" x2="400" y2="255" stroke="#221a14" stroke-width="2"/>
+            <rect x="0"   y="0"   width="400" height="200" fill="#3a2820"/>
+            <rect x="50"  y="30"  width="200" height="155" fill="#1a1410"/>
+            <rect x="56"  y="36"  width="188" height="143" fill="#201810"/>
+            <circle cx="150" cy="108" r="52" fill="none" stroke="#c9a96e" stroke-width="2" opacity=".5"/>
+            <circle cx="150" cy="108" r="30" fill="rgba(201,169,110,.1)"/>
+            <line x1="56" y1="36" x2="244" y2="179" stroke="#c9a96e" stroke-width=".5" opacity=".2"/>
+            <line x1="244" y1="36" x2="56" y2="179" stroke="#c9a96e" stroke-width=".5" opacity=".2"/>
+            <ellipse cx="220" cy="215" rx="140" ry="30" fill="#5a3e2a"/>
+            <ellipse cx="220" cy="210" rx="140" ry="28" fill="#6b4a30"/>
+            <rect x="118" y="235" width="10" height="40" fill="#4a3020"/>
+            <rect x="312" y="235" width="10" height="40" fill="#4a3020"/>
+            <rect x="80"  y="200" width="44" height="35" rx="4" fill="#7a5540"/>
+            <rect x="80"  y="192" width="44" height="18" rx="4" fill="#8a6450"/>
+            <rect x="320" y="200" width="44" height="35" rx="4" fill="#7a5540"/>
+            <rect x="320" y="192" width="44" height="18" rx="4" fill="#8a6450"/>
+            <line x1="220" y1="0" x2="220" y2="60"  stroke="#4a3020" stroke-width="2"/>
+            <ellipse cx="220" cy="70" rx="30" ry="11" fill="#c9a96e" opacity=".55"/>
+            <ellipse cx="220" cy="65" rx="28" ry="8"  fill="#e8c880" opacity=".3"/>
+            <ellipse cx="220" cy="75" rx="50" ry="28" fill="rgba(201,169,110,.12)"/>
+          </svg>
+          <div class="project-info">
+            <div class="project-tag">Residential · Milan</div>
+            <div class="project-name">Villa Canova Dining Room</div>
+          </div>
+        </div>
+
+
+        <div class="project-card animate-on-scroll" onclick="showPage('about')">
+          <svg class="project-thumb" viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+            <rect width="400" height="300" fill="#1e2a38"/>
+            <rect x="0"   y="0"   width="400" height="195" fill="#253040"/>
+            <polygon points="0,195 400,182 400,300 0,300" fill="#141e2a"/>
+            <line x1="0" y1="220" x2="400" y2="212" stroke="#1a2432" stroke-width="1.5"/>
+            <line x1="0" y1="260" x2="400" y2="254" stroke="#1a2432" stroke-width="1.5"/>
+            <rect x="55"  y="18"  width="290" height="165" fill="#0d1520"/>
+            <rect x="62"  y="24"  width="283" height="155" fill="#0f1825"/>
+            <rect x="198" y="18"  width="4"   height="165" fill="#2a3848"/>
+            <rect x="55"  y="100" width="290" height="4"   fill="#2a3848"/>
+            <rect x="68"  y="30"  width="28"  height="68"  fill="#0a1218"/>
+            <rect x="106" y="48"  width="24"  height="50"  fill="#0c1420"/>
+            <rect x="140" y="33"  width="50"  height="63"  fill="#0a1218"/>
+            <rect x="204" y="52"  width="34"  height="50"  fill="#0c1420"/>
+            <rect x="248" y="36"  width="26"  height="60"  fill="#0a1218"/>
+            <rect x="282" y="58"  width="30"  height="44"  fill="#0c1420"/>
+            <rect x="78"  y="58"  width="3"   height="3"   fill="#c9a96e" opacity=".5"/>
+            <rect x="115" y="68"  width="2"   height="2"   fill="white"   opacity=".3"/>
+            <rect x="160" y="46"  width="2"   height="2"   fill="#c9a96e" opacity=".5"/>
+            <rect x="215" y="65"  width="3"   height="3"   fill="white"   opacity=".3"/>
+            <rect x="258" y="50"  width="2"   height="2"   fill="#c9a96e" opacity=".4"/>
+            <rect x="38"  y="192" width="324" height="58"  rx="4" fill="#3a2e50"/>
+            <rect x="38"  y="183" width="324" height="22"  rx="4" fill="#4a3e60"/>
+            <rect x="38"  y="192" width="28"  height="58"  rx="3" fill="#4a3e60"/>
+            <rect x="334" y="192" width="28"  height="58"  rx="3" fill="#4a3e60"/>
+            <rect x="55"  y="188" width="88"  height="48"  rx="8" fill="#5a4e70"/>
+            <rect x="257" y="188" width="88"  height="48"  rx="8" fill="#5a4e70"/>
+            <rect x="12"  y="170" width="4"   height="28"  fill="#3a2818"/>
+            <ellipse cx="14" cy="170" rx="15" ry="7" fill="#c9a96e" opacity=".5"/>
+            <ellipse cx="14" cy="173" rx="26" ry="18" fill="rgba(201,169,110,.1)"/>
+            <rect x="384" y="170" width="4"   height="28"  fill="#3a2818"/>
+            <ellipse cx="386" cy="170" rx="15" ry="7" fill="#c9a96e" opacity=".5"/>
+            <ellipse cx="386" cy="173" rx="26" ry="18" fill="rgba(201,169,110,.1)"/>
+          </svg>
+          <div class="project-info">
+            <div class="project-tag">Hospitality · Tokyo</div>
+            <div class="project-name">Aoyama Suite Hotel</div>
+          </div>
+        </div>
+
+
+        <div class="project-card animate-on-scroll" onclick="showPage('about')">
+          <svg class="project-thumb" viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+            <rect width="400" height="300" fill="#f0e8dc"/>
+            <rect x="0" y="0"   width="400" height="210" fill="#f4ede3"/>
+            <polygon points="0,210 400,198 400,300 0,300" fill="#e4d8c8"/>
+            <line x1="0" y1="238" x2="400" y2="230" stroke="#d8ccbc" stroke-width="1.5"/>
+            <rect x="18" y="35"  width="168" height="170" fill="#e8e0d0"/>
+            <rect x="18" y="35"  width="3"   height="170" fill="#d4c8b4"/>
+            <rect x="183" y="35" width="3"   height="170" fill="#d4c8b4"/>
+            <rect x="18" y="35"  width="168" height="3"   fill="#d4c8b4"/>
+            <rect x="18" y="92"  width="168" height="2"   fill="#d4c8b4"/>
+            <rect x="18" y="149" width="168" height="2"   fill="#d4c8b4"/>
+            <rect x="18" y="202" width="168" height="3"   fill="#d4c8b4"/>
+            <rect x="102" y="35" width="2"   height="170" fill="#d4c8b4"/>
+            <rect x="28"  y="44"  width="11" height="42"  fill="#c9a96e"/>
+            <rect x="42"  y="48"  width="9"  height="38"  fill="#9c7c6a"/>
+            <rect x="54"  y="42"  width="13" height="44"  fill="#3d2b22"/>
+            <rect x="70"  y="45"  width="9"  height="41"  fill="#b8a898"/>
+            <rect x="82"  y="44"  width="15" height="42"  fill="#c9a96e" opacity=".7"/>
+            <ellipse cx="52" cy="112" rx="14" ry="20" fill="#9c7c6a" opacity=".8"/>
+            <ellipse cx="52" cy="108" rx="7"  ry="4"  fill="#8a6a5a" opacity=".9"/>
+            <rect x="78"  y="100" width="7"  height="26" fill="#3d2b22" opacity=".6"/>
+            <rect x="88"  y="103" width="7"  height="23" fill="#3d2b22" opacity=".5"/>
+            <rect x="115" y="44"  width="64" height="46" fill="#1a1410"/>
+            <rect x="119" y="48"  width="56" height="38" fill="#2a1e16"/>
+            <circle cx="147" cy="67" r="12"  fill="none" stroke="#c9a96e" stroke-width="1.5" opacity=".6"/>
+            <rect x="218" y="175" width="164" height="8" rx="2" fill="#6b4a38"/>
+            <rect x="226" y="183" width="6"   height="38" fill="#5a3e28"/>
+            <rect x="370" y="183" width="6"   height="38" fill="#5a3e28"/>
+            <rect x="260" y="128" width="76"  height="48" rx="3" fill="#1a1410"/>
+            <rect x="264" y="132" width="68"  height="40" fill="#1e2030"/>
+            <rect x="295" y="175" width="10"  height="6"  fill="#1a1410"/>
+            <rect x="248" y="190" width="66"  height="48" rx="6" fill="#4a3e60"/>
+            <rect x="248" y="180" width="66"  height="24" rx="6" fill="#5a4e70"/>
+            <rect x="248" y="232" width="9"   height="28" fill="#3a3050"/>
+            <rect x="305" y="232" width="9"   height="28" fill="#3a3050"/>
+            <rect x="362" y="165" width="9"   height="12" rx="2" fill="#9c7c6a"/>
+            <ellipse cx="366" cy="162" rx="11" ry="13"  fill="#3a5028"/>
+            <path d="M366,149 C360,137 350,133 347,142 C354,140 361,150 366,160Z" fill="#4a6035"/>
+            <path d="M366,149 C372,137 382,133 385,142 C378,140 371,150 366,160Z" fill="#4a6035"/>
+          </svg>
+          <div class="project-info">
+            <div class="project-tag">Commercial · London</div>
+            <div class="project-name">Clerkenwell Studio Office</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <section class="section" style="background: var(--sand);">
+    <div class="container">
+      <div class="section-label animate-on-scroll">Why Forma</div>
+      <h2 class="animate-on-scroll">Design that <span class="text-italic">feels right</span></h2>
+      <div class="divider animate-on-scroll"></div>
+
+      <div class="why-grid">
+        <div class="why-card animate-on-scroll">
+          <div class="why-icon">✦</div>
+          <h3>Timeless Design</h3>
+          <p>We create spaces that are beautiful today and still feel right ten years from now. No trends, just considered craft.</p>
+        </div>
+        <div class="why-card animate-on-scroll">
+          <div class="why-icon">◎</div>
+          <h3>We Listen First</h3>
+          <p>Every project begins with understanding how you truly live — your habits, your taste, your life. Then we design.</p>
+        </div>
+        <div class="why-card animate-on-scroll">
+          <div class="why-icon">⬡</div>
+          <h3>End-to-End Care</h3>
+          <p>From first sketch to final cushion, we manage every detail so you can enjoy the journey — not just the result.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="testimonial-section animate-on-scroll">
+    <span class="quote-mark">"</span>
+    <blockquote>
+      Forma didn't just redesign our home — they discovered it.
+      Every room feels entirely ours, yet more beautiful than we imagined possible.
+    </blockquote>
+    <cite>— Isabelle &amp; Marc Laurent · Private Residence, Paris</cite>
+  </section>
+
+
+  <section class="home-cta animate-on-scroll">
+    <div class="section-label" style="justify-content:center;">Begin Your Journey</div>
+    <h2>Ready to <span class="text-italic">transform</span> your space?</h2>
+    <p>Book a no-obligation consultation and let's talk about what's possible for your home or business.</p>
+    <button class="btn btn-dark" onclick="showPage('contact')">Book a Consultation</button>
+  </section>
+
+</main>
+
+<main class="page" id="page-about">
+
+
+  <section class="section">
+    <div class="container">
+      <div class="about-intro">
+
+
+        <div class="about-intro-text">
+          <div class="section-label animate-on-scroll">About Forma Studio</div>
+          <h1 class="animate-on-scroll">Crafting spaces<br><span class="text-italic">since 2009</span></h1>
+          <div class="divider animate-on-scroll"></div>
+          <p class="animate-on-scroll">
+            Founded in Cape Town and now practising across three continents,
+            Forma Studio is a full-service interior design practice led by
+            creative director Sophia Marlowe.
+          </p>
+          <p class="animate-on-scroll">
+            We bring architectural precision, artisanal attention, and deep human
+            empathy to every project — from a single room refresh to a
+            full hospitality fit-out.
+          </p>
+          <button class="btn btn-dark animate-on-scroll" style="margin-top:10px;" onclick="showPage('contact')">
+            Work with Us
+          </button>
+        </div>
+
+
+        <div class="about-image animate-on-scroll">
+          <svg viewBox="0 0 480 420" xmlns="http://www.w3.org/2000/svg">
+            <rect width="480" height="420" fill="#2a1f18"/>
+            <rect x="0" y="0" width="480" height="420" fill="#3a2818"/>
+
+            <rect x="30"  y="275" width="420" height="10" rx="2" fill="#5a3e28"/>
+            <rect x="42"  y="285" width="10"  height="90" fill="#4a3020"/>
+            <rect x="428" y="285" width="10"  height="90" fill="#4a3020"/>
+
+            <rect x="55" y="238" width="260" height="40" fill="#d4c8a8" opacity=".9"/>
+            <line x1="65"  y1="252" x2="295" y2="252" stroke="#8a7a5a" stroke-width="1"/>
+            <line x1="65"  y1="263" x2="295" y2="263" stroke="#8a7a5a" stroke-width="1"/>
+            <rect x="85"  y="242" width="55" height="18" fill="none" stroke="#8a7a5a" stroke-width="1"/>
+            <rect x="155" y="242" width="55" height="18" fill="none" stroke="#8a7a5a" stroke-width="1"/>
+
+            <rect x="325" y="244" width="24" height="28" fill="#9c7c6a"/>
+            <rect x="353" y="244" width="24" height="28" fill="#c9a96e"/>
+            <rect x="381" y="244" width="24" height="28" fill="#3d2b22"/>
+
+            <rect x="55"  y="30"  width="370" height="195" fill="#4a3528"/>
+            <rect x="72"  y="46"  width="85"  height="72"  fill="#c9a96e" opacity=".3"/>
+            <rect x="78"  y="52"  width="73"  height="60"  fill="#b8a898" opacity=".4"/>
+            <rect x="170" y="40"  width="65"  height="95"  fill="#3d2b22" opacity=".5"/>
+            <rect x="248" y="46"  width="112" height="85"  fill="#9c7c6a" opacity=".3"/>
+            <rect x="72"  y="132" width="132" height="80"  fill="#1a1410" opacity=".4"/>
+            <rect x="218" y="132" width="76"  height="80"  fill="#c9a96e" opacity=".25"/>
+            <rect x="308" y="132" width="76"  height="80"  fill="#b8a898" opacity=".3"/>
+
+            <rect x="385" y="185" width="4"   height="100" fill="#4a3020"/>
+            <ellipse cx="387" cy="185" rx="24" ry="10" fill="#c9a96e" opacity=".55"/>
+            <ellipse cx="387" cy="190" rx="38" ry="26" fill="rgba(201,169,110,.15)"/>
+
+            <ellipse cx="196" cy="162" rx="26" ry="30" fill="#5a4030"/>
+            <rect x="154" y="190" width="84"  height="95"  rx="8" fill="#4a3028"/>
+            <rect x="136" y="198" width="22"  height="55"  rx="6" fill="#4a3028"/>
+            <rect x="238" y="198" width="22"  height="55"  rx="6" fill="#4a3028"/>
+            <ellipse cx="196" cy="158" rx="22" ry="26" fill="#c8a080"/>
+
+            <ellipse cx="196" cy="142" rx="26" ry="20" fill="#3d2b22"/>
+            <ellipse cx="173" cy="162" rx="8"  ry="14" fill="#3d2b22"/>
+            <ellipse cx="219" cy="162" rx="8"  ry="14" fill="#3d2b22"/>
+          </svg>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <section class="section team-section">
+    <div class="container">
+      <div class="section-label animate-on-scroll">The People</div>
+      <h2 class="animate-on-scroll">Meet the <span class="text-italic">team</span></h2>
+      <div class="divider animate-on-scroll"></div>
+
+      <div class="team-grid">
+
+
+        <div class="team-card animate-on-scroll">
+          <div class="team-avatar">
+            <svg viewBox="0 0 300 360" xmlns="http://www.w3.org/2000/svg">
+              <rect width="300" height="360" fill="#e0d4c4"/>
+              <polygon points="0,240 300,220 300,360 0,360" fill="#c8baa8"/>
+              <ellipse cx="150" cy="125" rx="52" ry="58" fill="#9c7c6a"/>
+              <rect x="82" y="178" width="136" height="182" rx="12" fill="#8a6a5a"/>
+              <rect x="58" y="186" width="28"  height="96"  rx="8"  fill="#8a6a5a"/>
+              <rect x="214" y="186" width="28" height="96"  rx="8"  fill="#8a6a5a"/>
+              <ellipse cx="150" cy="120" rx="33" ry="38" fill="#b8906e"/>
+
+              <ellipse cx="150" cy="90"  rx="52" ry="38" fill="#3d2b22"/>
+              <ellipse cx="102" cy="128" rx="11" ry="18" fill="#3d2b22"/>
+              <ellipse cx="198" cy="128" rx="11" ry="18" fill="#3d2b22"/>
+            </svg>
+          </div>
+          <div class="team-info">
+            <div class="team-name">Sophia Marlowe</div>
+            <div class="team-role">Creative Director &amp; Founder</div>
+            <p class="team-bio">With a Masters in Architecture from the Bartlett and 15 years' experience, Sophia leads the studio's creative vision and oversees all major projects.</p>
+          </div>
+        </div>
+
+
+        <div class="team-card animate-on-scroll">
+          <div class="team-avatar">
+            <svg viewBox="0 0 300 360" xmlns="http://www.w3.org/2000/svg">
+              <rect width="300" height="360" fill="#d4cfc8"/>
+              <polygon points="0,240 300,222 300,360 0,360" fill="#bcb4a8"/>
+              <ellipse cx="150" cy="125" rx="52" ry="58" fill="#9c8878"/>
+              <rect x="82"  y="178" width="136" height="182" rx="12" fill="#7a6858"/>
+              <rect x="58"  y="186" width="28"  height="96"  rx="8"  fill="#7a6858"/>
+              <rect x="214" y="186" width="28"  height="96"  rx="8"  fill="#7a6858"/>
+              <ellipse cx="150" cy="120" rx="33" ry="38" fill="#c8a080"/>
+
+              <ellipse cx="150" cy="86"  rx="50" ry="33" fill="#1a1410"/>
+              <ellipse cx="150" cy="90"  rx="36" ry="26" fill="#1a1410"/>
+            </svg>
+          </div>
+          <div class="team-info">
+            <div class="team-name">James Oduya</div>
+            <div class="team-role">Senior Interior Architect</div>
+            <p class="team-bio">James specialises in residential and hospitality projects, known for merging traditional crafts with contemporary living.</p>
+          </div>
+        </div>
+
+
+        <div class="team-card animate-on-scroll">
+          <div class="team-avatar">
+            <svg viewBox="0 0 300 360" xmlns="http://www.w3.org/2000/svg">
+              <rect width="300" height="360" fill="#c8c0b4"/>
+              <polygon points="0,240 300,224 300,360 0,360" fill="#b0a89c"/>
+              <ellipse cx="150" cy="125" rx="52" ry="58" fill="#b09080"/>
+              <rect x="82"  y="178" width="136" height="182" rx="12" fill="#c9a96e" opacity=".85"/>
+              <rect x="58"  y="186" width="28"  height="96"  rx="8"  fill="#c9a96e" opacity=".85"/>
+              <rect x="214" y="186" width="28"  height="96"  rx="8"  fill="#c9a96e" opacity=".85"/>
+              <ellipse cx="150" cy="120" rx="33" ry="38" fill="#d4a87a"/>
+
+              <ellipse cx="150" cy="84"  rx="56" ry="34" fill="#6b4a2a"/>
+              <rect x="96"  y="96"  width="15"  height="115" rx="8" fill="#6b4a2a"/>
+              <rect x="189" y="96"  width="15"  height="115" rx="8" fill="#6b4a2a"/>
+            </svg>
+          </div>
+          <div class="team-info">
+            <div class="team-name">Lena Voss</div>
+            <div class="team-role">FF&amp;E Designer</div>
+            <p class="team-bio">Lena curates all furniture, fixtures, and equipment — from custom bespoke commissions to rare vintage finds that give a space its soul.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <section class="section">
+    <div class="container">
+      <div class="section-label animate-on-scroll">What Guides Us</div>
+      <h2 class="animate-on-scroll">Our <span class="text-italic">values</span></h2>
+      <div class="divider animate-on-scroll"></div>
+
+      <div class="values-grid">
+        <div class="value-item animate-on-scroll">
+          <div class="value-num">01</div>
+          <div class="value-body">
+            <h3>Craft above all</h3>
+            <p>Every material, joint, and finish is considered as part of an honest, enduring whole. We believe in things made with skill and care.</p>
+          </div>
+        </div>
+        <div class="value-item animate-on-scroll">
+          <div class="value-num">02</div>
+          <div class="value-body">
+            <h3>Listen first, design second</h3>
+            <p>Great design is discovered through dialogue. We invest deeply in understanding your life before we pick up a pencil.</p>
+          </div>
+        </div>
+        <div class="value-item animate-on-scroll">
+          <div class="value-num">03</div>
+          <div class="value-body">
+            <h3>Beauty is functional</h3>
+            <p>We reject the idea that aesthetics and practicality are at odds. The most beautiful spaces are almost always the most liveable.</p>
+          </div>
+        </div>
+        <div class="value-item animate-on-scroll">
+          <div class="value-num">04</div>
+          <div class="value-body">
+            <h3>Responsible choices</h3>
+            <p>We prioritise sustainable materials, local artisans, and long-lasting quality — for spaces that age gracefully.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="section" style="background:var(--sand);">
+    <div class="container">
+      <div class="section-label animate-on-scroll">What We Offer</div>
+      <h2 class="animate-on-scroll">Our <span class="text-italic">services</span></h2>
+      <div class="divider animate-on-scroll"></div>
+
+      <div class="services-list">
+        <div class="service-row animate-on-scroll">
+          <span class="service-num">01</span>
+          <div class="service-body">
+            <h3>Full Interior Design</h3>
+            <p>Comprehensive design from concept to completion — spatial planning, material palettes, lighting, and site supervision.</p>
+          </div>
+          <span class="service-badge">Residential · Commercial</span>
+        </div>
+        <div class="service-row animate-on-scroll">
+          <span class="service-num">02</span>
+          <div class="service-body">
+            <h3>Interior Architecture</h3>
+            <p>Structural reconfiguration, bespoke joinery, and all built-in elements that define the bones of a space.</p>
+          </div>
+          <span class="service-badge">New Build · Renovation</span>
+        </div>
+        <div class="service-row animate-on-scroll">
+          <span class="service-num">03</span>
+          <div class="service-body">
+            <h3>Hospitality Design</h3>
+            <p>Hotels, restaurants, and private clubs — we merge brand narrative with seamless, memorable guest experiences.</p>
+          </div>
+          <span class="service-badge">Hotels · F&amp;B</span>
+        </div>
+        <div class="service-row animate-on-scroll">
+          <span class="service-num">04</span>
+          <div class="service-body">
+            <h3>Design Consultation</h3>
+            <p>A focused two-hour session with a senior designer — ideal for self-builders who want expert direction fast.</p>
+          </div>
+          <span class="service-badge">1-day turnaround</span>
+        </div>
+        <div class="service-row animate-on-scroll">
+          <span class="service-num">05</span>
+          <div class="service-body">
+            <h3>Styling &amp; Art Curation</h3>
+            <p>The final layer — soft furnishings, artwork, and living plants sourced and installed with considered intent.</p>
+          </div>
+          <span class="service-badge">Move-in Ready</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="section process-section">
+    <div class="container">
+      <div class="section-label animate-on-scroll">How We Work</div>
+      <h2 class="animate-on-scroll">Our <span class="text-italic">process</span></h2>
+
+      <div class="process-grid">
+        <div class="process-step animate-on-scroll">
+          <div class="step-num">01</div>
+          <div class="step-title">Discovery</div>
+          <p class="step-desc">A deep-dive to understand your vision, lifestyle, and constraints. We visit the site and absorb every detail.</p>
+        </div>
+        <div class="process-step animate-on-scroll">
+          <div class="step-num">02</div>
+          <div class="step-title">Concept</div>
+          <p class="step-desc">A cohesive design concept: spatial plans, mood boards, material palettes, and furniture directions for your review.</p>
+        </div>
+        <div class="process-step animate-on-scroll">
+          <div class="step-num">03</div>
+          <div class="step-title">Development</div>
+          <p class="step-desc">Technical drawings, specifications, and contractor briefings. Every detail resolved before a single wall is touched.</p>
+        </div>
+        <div class="process-step animate-on-scroll">
+          <div class="step-num">04</div>
+          <div class="step-title">Delivery</div>
+          <p class="step-desc">On-site coordination, installation, and final styling. We don't leave until the space is exactly as envisioned.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<main class="page" id="page-contact">
+
+  <div class="contact-layout">
+
+
+    <div class="contact-info">
+      <div>
+        <div class="section-label">Get in Touch</div>
+        <h1>Let's start your <span class="text-italic">project</span></h1>
+      </div>
+
+      <p>
+        Whether you're renovating a single room or building from scratch,
+        we'd love to hear about your project. Fill in the form and we'll
+        be in touch within one business day.
+      </p>
+
+      <div class="contact-details">
+        <div>
+          <div class="contact-detail-label">Studio Address</div>
+          <div class="contact-detail-value">12 Buitenkant Street</div>
+          <div class="contact-detail-sub">Cape Town, 8001 · South Africa</div>
+        </div>
+        <div>
+          <div class="contact-detail-label">Email</div>
+          <div class="contact-detail-value"><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="f8909d949497b89e978a95998b8c8d9c9197d69b97">[email&#160;protected]</a></div>
+        </div>
+        <div>
+          <div class="contact-detail-label">Phone</div>
+          <div class="contact-detail-value">+27 21 461 0090</div>
+          <div class="contact-detail-sub">Mon – Fri · 8:30 to 17:30 SAST</div>
+        </div>
+        <div>
+          <div class="contact-detail-label">Social</div>
+          <div class="social-row" style="margin-top:8px;">
+            <span class="social-btn" title="Instagram">IG</span>
+            <span class="social-btn" title="Pinterest">PT</span>
+            <span class="social-btn" title="LinkedIn">LI</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+    <div class="contact-form-panel">
+      <h2>Tell us about <span class="text-italic">your space</span></h2>
+
+
+      <div class="form-success" id="form-success">
+        ✦ &nbsp; Thank you! We've received your enquiry and will be in touch within one business day.
+      </div>
+
+      <form id="contact-form" onsubmit="handleFormSubmit(event)" novalidate>
+
+        <div class="form-row">
+          <div class="form-field">
+            <label for="fname">First Name *</label>
+            <input type="text" id="fname" placeholder="Isabelle" required />
+          </div>
+          <div class="form-field">
+            <label for="lname">Last Name *</label>
+            <input type="text" id="lname" placeholder="Laurent" required />
+          </div>
+        </div>
+
+        <div class="form-field">
+          <label for="email">Email Address *</label>
+          <input type="email" id="email" placeholder="you@email.com" required />
+        </div>
+
+        <div class="form-field">
+          <label for="phone">Phone Number (optional)</label>
+          <input type="tel" id="phone" placeholder="+27 ..." />
+        </div>
+
+        <div class="form-field">
+          <label for="service">Service Interested In</label>
+          <select id="service">
+            <option value="">Please select…</option>
+            <option>Full Interior Design</option>
+            <option>Interior Architecture</option>
+            <option>Hospitality Design</option>
+            <option>Design Consultation</option>
+            <option>Styling &amp; Art Curation</option>
+            <option>Not sure yet</option>
+          </select>
+        </div>
+
+        <div class="form-field">
+          <label for="budget">Approximate Budget</label>
+          <select id="budget">
+            <option value="">Prefer not to say</option>
+            <option>Under R200 000</option>
+            <option>R200 000 – R500 000</option>
+            <option>R500 000 – R1 000 000</option>
+            <option>R1 000 000 – R3 000 000</option>
+            <option>R3 000 000+</option>
+          </select>
+        </div>
+
+        <div class="form-field">
+          <label for="message">Tell Us About Your Project *</label>
+          <textarea id="message" placeholder="Describe your space, what you'd like to achieve, and any timeline you have in mind…" required></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-dark form-submit">Send Enquiry</button>
+
+      </form>
+    </div>
+
+  </div>
+
+
+  <div class="map-strip">
+    <svg class="map-svg" viewBox="0 0 1100 280" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
+      <rect width="1100" height="280" fill="#e8ddd0"/>
+
+      <line x1="0"    y1="70"  x2="1100" y2="70"  stroke="#d4c8b4" stroke-width="8"/>
+      <line x1="0"    y1="140" x2="1100" y2="140" stroke="#d4c8b4" stroke-width="14"/>
+      <line x1="0"    y1="210" x2="1100" y2="210" stroke="#d4c8b4" stroke-width="8"/>
+      <line x1="110"  y1="0"   x2="110"  y2="280" stroke="#d4c8b4" stroke-width="8"/>
+      <line x1="260"  y1="0"   x2="260"  y2="280" stroke="#d4c8b4" stroke-width="8"/>
+      <line x1="440"  y1="0"   x2="440"  y2="280" stroke="#d4c8b4" stroke-width="14"/>
+      <line x1="630"  y1="0"   x2="630"  y2="280" stroke="#d4c8b4" stroke-width="8"/>
+      <line x1="780"  y1="0"   x2="780"  y2="280" stroke="#d4c8b4" stroke-width="8"/>
+      <line x1="940"  y1="0"   x2="940"  y2="280" stroke="#d4c8b4" stroke-width="8"/>
+
+      <rect x="120"  y="80"  width="130" height="52" fill="#d4c8b4" opacity=".8"/>
+      <rect x="120"  y="148" width="130" height="54" fill="#d4c8b4" opacity=".8"/>
+      <rect x="270"  y="80"  width="160" height="52" fill="#d4c8b4" opacity=".8"/>
+      <rect x="270"  y="148" width="160" height="54" fill="#d4c8b4" opacity=".8"/>
+      <rect x="450"  y="80"  width="170" height="52" fill="#d4c8b4" opacity=".8"/>
+      <rect x="450"  y="148" width="170" height="54" fill="#d4c8b4" opacity=".8"/>
+      <rect x="640"  y="80"  width="130" height="52" fill="#d4c8b4" opacity=".8"/>
+      <rect x="640"  y="148" width="130" height="54" fill="#d4c8b4" opacity=".8"/>
+      <rect x="790"  y="80"  width="140" height="52" fill="#d4c8b4" opacity=".8"/>
+      <rect x="790"  y="148" width="140" height="54" fill="#d4c8b4" opacity=".8"/>
+      <rect x="950"  y="80"  width="140" height="52" fill="#d4c8b4" opacity=".8"/>
+      <rect x="950"  y="148" width="140" height="54" fill="#d4c8b4" opacity=".8"/>
+
+      <rect x="450" y="148" width="80"  height="54" fill="#9c7c6a"/>
+
+      <circle cx="490" cy="175" r="13" fill="#3d2b22"/>
+      <circle cx="490" cy="175" r="5"  fill="#c9a96e"/>
+    </svg>
+    <div class="map-label">12 Buitenkant Street, Cape Town</div>
+  </div>
+
+</main>
+
+<footer>
+  <div class="footer-grid">
+
+
+    <div class="footer-brand">
+      <div class="logo">
+        <div class="logo-icon"><span>F</span></div>
+        <div class="logo-text">
+          <span class="logo-name">FORMA</span>
+          <span class="logo-sub">Studio · Interior Design</span>
+        </div>
+      </div>
+      <p class="footer-desc">
+        Award-winning interior design practice based in Cape Town,
+        working globally since 2009.
+      </p>
+    </div>
+
+
+    <div class="footer-col">
+      <h4>Navigate</h4>
+      <ul>
+        <li><a href="#" onclick="showPage('home');   return false;">Home</a></li>
+        <li><a href="#" onclick="showPage('about');  return false;">About</a></li>
+        <li><a href="#" onclick="showPage('about');  return false;">Services</a></li>
+        <li><a href="#" onclick="showPage('contact');return false;">Contact</a></li>
+      </ul>
+    </div>
+
+
+    <div class="footer-col">
+      <h4>Services</h4>
+      <ul>
+        <li><a href="#">Full Interior Design</a></li>
+        <li><a href="#">Interior Architecture</a></li>
+        <li><a href="#">Hospitality Design</a></li>
+        <li><a href="#">Design Consultation</a></li>
+        <li><a href="#">Art Curation</a></li>
+      </ul>
+    </div>
+
+
+    <div class="footer-col">
+      <h4>Studio</h4>
+      <ul>
+        <li><a href="#">12 Buitenkant St</a></li>
+        <li><a href="#">Cape Town, 8001</a></li>
+        <li><a href="#"><span class="__cf_email__" data-cfemail="aac2cfc6c6c5eaccc5d8c7cbd9dedfcec3c584c9c5">[email&#160;protected]</span></a></li>
+        <li><a href="#">+27 21 461 0090</a></li>
+      </ul>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>© <span id="footer-year"></span> Forma Studio (Pty) Ltd. All
